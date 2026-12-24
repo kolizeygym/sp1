@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Speaking Part 1 — Work, Hometown, Home & More | @ielts_in1month</title>
+<style>
+  :root{
+    --bg:#0f1220;
+    --card:#171a2e;
+    --card2:#1e2238;
+    --accent:#4f8cff;
+    --accent2:#22d3a6;
+    --text:#e8eaf6;
+    --muted:#9aa3c7;
+    --border:#2a2f4a;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    padding:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:900px;
+    margin:0 auto;
+    padding:28px 18px 110px;
+  }
+
+  /* ---------- STICKY TOP BAR ---------- */
+  .topbar{
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:rgba(15,18,32,.88);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--border);
+    padding:9px 16px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    font-size:13.5px;
+  }
+  .topbar .tb-left{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:var(--muted);
+    font-weight:600;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .topbar .tb-left .dot{
+    width:8px;height:8px;border-radius:50%;
+    background:var(--accent2);
+    flex:0 0 auto;
+    box-shadow:0 0 0 3px rgba(34,211,166,.18);
+  }
+  .topbar a{
+    color:#08101f;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    text-decoration:none;
+    font-weight:800;
+    font-size:13px;
+    padding:6px 14px;
+    border-radius:999px;
+    white-space:nowrap;
+    flex:0 0 auto;
+  }
+
+  /* ---------- HEADER ---------- */
+  .header{
+    background:linear-gradient(135deg,#4f8cff 0%,#7b5cff 55%,#22d3a6 100%);
+    border-radius:20px;
+    padding:32px 26px;
+    position:relative;
+    overflow:hidden;
+    margin:24px 0 26px;
+  }
+  .header::after{
+    content:"";
+    position:absolute;
+    top:-60px;right:-60px;
+    width:220px;height:220px;
+    background:rgba(255,255,255,.14);
+    border-radius:50%;
+  }
+  .badge{
+    display:inline-block;
+    background:rgba(0,0,0,.28);
+    color:#fff;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    padding:7px 13px;
+    border-radius:999px;
+    margin-bottom:14px;
+  }
+  .header h1{
+    margin:0 0 8px;
+    font-size:clamp(22px,4vw,30px);
+    line-height:1.25;
+    color:#fff;
+  }
+  .header p{
+    margin:0;
+    color:rgba(255,255,255,.92);
+    font-size:15px;
+    max-width:660px;
+  }
+  .tg-link{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    margin-top:18px;
+    background:#fff;
+    color:#1a1d2e;
+    font-weight:700;
+    font-size:15px;
+    text-decoration:none;
+    padding:11px 20px;
+    border-radius:999px;
+    transition:.2s;
+    box-shadow:0 8px 22px rgba(0,0,0,.28);
+  }
+  .tg-link:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.35);}
+  .tg-link svg{width:20px;height:20px;flex:0 0 auto;}
+
+  /* ---------- TOC ---------- */
+  .toc{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:16px;
+    padding:18px 20px;
+    margin-bottom:20px;
+  }
+  .toc h2{
+    margin:0 0 12px;
+    font-size:16px;
+    color:#fff;
+  }
+  .toc-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+    gap:8px;
+  }
+  .toc-grid a{
+    color:var(--muted);
+    text-decoration:none;
+    font-size:13.5px;
+    padding:8px 11px;
+    background:var(--card2);
+    border:1px solid var(--border);
+    border-radius:9px;
+    transition:.15s;
+    display:block;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+  .toc-grid a:hover{
+    color:#fff;
+    border-color:var(--accent);
+    background:rgba(79,140,255,.12);
+  }
+
+  /* ---------- TOPIC SECTION ---------- */
+  section.topic{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:16px;
+    padding:20px 20px 14px;
+    margin-bottom:18px;
+    scroll-margin-top:60px;
+  }
+  section.topic > h2{
+    margin:0 0 14px;
+    font-size:18px;
+    letter-spacing:.01em;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#fff;
+  }
+  section.topic > h2 .num{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-width:32px;height:32px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#08101f;
+    font-size:13px;
+    font-weight:800;
+    border-radius:9px;
+    flex:0 0 auto;
+  }
+
+  /* ---------- QUESTION LIST ---------- */
+  ol.q-list{
+    margin:0;
+    padding:0 0 6px;
+    list-style:none;
+    counter-reset:q;
+  }
+  ol.q-list li{
+    counter-increment:q;
+    position:relative;
+    padding:9px 0 9px 40px;
+    font-size:15px;
+    color:#dbe4ff;
+    border-bottom:1px solid var(--border);
+  }
+  ol.q-list li:last-child{border-bottom:none;}
+  ol.q-list li::before{
+    content:counter(q);
+    position:absolute;
+    left:0;top:9px;
+    width:26px;height:26px;
+    display:flex;align-items:center;justify-content:center;
+    background:rgba(79,140,255,.16);
+    border:1px solid rgba(79,140,255,.35);
+    color:#c9d6ff;
+    font-size:12.5px;
+    font-weight:800;
+    border-radius:8px;
+  }
+
+  /* ---------- FLOATING TG BUTTON ---------- */
+  .float-tg{
+    position:fixed;
+    right:18px;
+    bottom:18px;
+    z-index:60;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#08101f;
+    font-weight:800;
+    font-size:14px;
+    text-decoration:none;
+    padding:12px 18px;
+    border-radius:999px;
+    box-shadow:0 12px 30px rgba(34,211,166,.35);
+    transition:.2s;
+  }
+  .float-tg:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(34,211,166,.45);}
+  .float-tg svg{width:18px;height:18px;flex:0 0 auto;}
+
+  /* ---------- FOOTER CTA ---------- */
+  .cta{
+    background:linear-gradient(135deg,rgba(79,140,255,.18),rgba(34,211,166,.14));
+    border:1px solid var(--border);
+    border-radius:16px;
+    padding:24px 20px;
+    text-align:center;
+    margin-top:26px;
+  }
+  .cta h3{margin:0 0 8px;font-size:18px;color:#fff;}
+  .cta p{margin:0 0 16px;color:var(--muted);font-size:14.5px;}
+  .watermark{
+    text-align:center;
+    color:#5b6488;
+    font-size:12.5px;
+    margin-top:22px;
+  }
+  .watermark b{color:#8b96c4;}
+
+  @media (max-width:520px){
+    .wrap{padding:16px 12px 100px;}
+    .header{padding:24px 18px;border-radius:16px;}
+    section.topic{padding:18px 15px 10px;border-radius:14px;}
+    .toc-grid{grid-template-columns:1fr;}
+    .float-tg{right:12px;bottom:12px;padding:11px 15px;font-size:13px;}
+    .topbar .tb-left{font-size:12.5px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= STICKY TOP BAR ================= -->
+<div class="topbar">
+  <div class="tb-left"><span class="dot"></span> Private channel · @ielts_in1month</div>
+  <a href="https://t.me/ielts_in1month" target="_blank" rel="noopener">Telegram →</a>
+</div>
+
+<div class="wrap">
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <span class="badge">Private Channel Materials</span>
+    <h1>IELTS Speaking Part 1</h1>
+    <p>Work and studies, schools and workplaces · Hometown · Home and accommodation · Street markets · Travelling · Collecting · Computers and tablets · Shoes · Recycling and rubbish · Politeness · Names · Being bored</p>
+    <a class="tg-link" href="https://t.me/ielts_in1month" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M21.94 4.9 18.6 20.6c-.25 1.1-.9 1.37-1.82.85l-5.03-3.71-2.43 2.34c-.27.27-.5.5-1.01.5l.36-5.13L17.6 7.1c.4-.36-.09-.56-.63-.2L4.1 14.9l-4.98-1.56C-1.4 13.06-1.42 12.3.6 11.63L20.4 3.99c1.1-.4 2.06.26 1.54 1.9z"/>
+      </svg>
+      @ielts_in1month
+    </a>
+  </header>
+
+  <!-- ================= TOC ================= -->
+  <nav class="toc">
+    <h2>Topics</h2>
+    <div class="toc-grid">
+      <a href="#t2">2 — Work and studies, schools and workplaces</a>
+      <a href="#t3">3 — Hometown, area you live in</a>
+      <a href="#t4">4 — Home and accommodation</a>
+      <a href="#t5">5 — Street markets</a>
+      <a href="#t6">6 — Travelling</a>
+      <a href="#t7">7 — Collecting things</a>
+      <a href="#t8">8 — Computers and tablets</a>
+      <a href="#t9">9 — Shoes</a>
+      <a href="#t10">10 — Recycling and rubbish</a>
+      <a href="#t11">11 — Politeness</a>
+      <a href="#t12">12 — Names</a>
+      <a href="#t13">13 — Being bored</a>
+    </div>
+  </nav>
+
+  <!-- ================= TOPIC 2 ================= -->
+  <section class="topic" id="t2">
+    <h2><span class="num">2</span> Work and studies, schools and workplaces</h2>
+    <ol class="q-list">
+      <li>Do you work or are you a student?</li>
+      <li>What work do you do? What subjects are you studying?</li>
+      <li>Why did you choose that job?</li>
+      <li>Why did you choose to study that subject?</li>
+      <li>Do you like your job?</li>
+      <li>Is there anything you dislike about your job?</li>
+      <li>What do you like about your studies?</li>
+      <li>What do you dislike about your studies?</li>
+    </ol>
+  </section>
+
+  <!-- ================= TOPIC 3 ================= -->
+  <section class="topic" id="t3">
+    <h2><span class="num">3</span> Hometown, area you live in</h2>
+    <ol class="q-list">
+      <li>Please describe your hometown a little.</li>
+      <li>What is your town well-known for?</li>
+      <li>Do you like your home town?</li>
+      <li>Is that a big city or a small place?</li>
+      <li>How long have you been living there?</li>
+      <li>Do you think you will continue living there for a long time?</li>
+      <li>Would you like to live in the countryside in the future?</li>
+      <li>Have you ever lived in the countryside?</li>
+      <li>Do you ever spend time in the countryside?</li>
+      <li>What is the difference between living in the countryside and the city?</li>
+      <li>What do people living in the countryside like to do?</li>
+      <li>What do you like to do in the countryside?</li>
+      <li>How has your town changed over the last 20 years?</li>
+    </ol>
+  </section>
+
+  <!-- ================= TOPIC 4 ================= -->
+  <section class="topic" id="t4">
+    <h2><span class="num">4</span> Home and accommodation</h2>
+    <ol class="q-list">
+      <li>What colour would you choose to paint the walls of your room?</li>
+      <li>What colour would you never use in your home?</li>
+      <li>Can you describe the place where you live?</li>
+      <li>What kind of housing accommodation do you live in?</li>
+      <li>What do you like about your flat?</li>
+      <li>Which room does your family spend most of the time in?</li>
+      <li>What can you see from the windows where you live?</li>
+      <li>Do you prefer living in a house or a flat?</li>
+      <li>What would you like to change in your flat?</li>
+      <li>What do you dislike about your flat?</li>
+    </ol>
+  </section>
+
+  <!-- ================= TOPIC 5 ================= -->
+  <section class="topic" id="t5">
+    <h2><span class="num">5</span> Street markets</h2>
+    <ol class="q-list">
+      <li>What do street markets sell?</li>
+      <li>What do people usually buy at street markets?</li>
+      <li>Are there many street markets in your country?</li>
+      <li>What is the difference between street markets and supermarkets?</li>
+      <li>Do you prefer shopping in a shopping mall or at a street market?</li>
+      <li>Do many people go to street markets in your country?</li>
+      <li>Do you like going to street markets?</li>
+    </ol>
+  </section>
+
+  <!-- ================= TOPIC 6 ================= -->
+  <section class="topic" id="t6">
+    <h2><span class="num">6</span> Travelling</h2>
+    <ol class="q-list">
+      <li>Do you like traveling?</li>
+      <li>Do you like travelling long distances?</li>
+      <li>Would you like to travel long distances more often in the future?</li>
+      <li>Do you often travel by plane?</li>
+    </ol>
+  </section>
+
+  <!-- ================= TOPIC 7 ================= -->
+  <section class="topic" id="t7">
+    <h2><span class="num">7</span> Collecting things</h2>
+    <ol class="q-list">
+      <li>Do you collect things?</li>
+      <li>What items are considered collectibles in your country?</li>
+      <li>Is collecting a popular pastime in your country?</li>
+      <li>Do a lot of people in your country collect things?</li>
+      <li>Why do people like collecting?</li>
+      <li>What are the benefits of collecting?</li>
+    </ol>
+  </section>
+
+  <!-- ================= TOPIC 8 ================= -->
+  <section class="topic" id="t8">
+    <h2><span class="num">8</span> Computers and tablets</h2>
+    <ol class="q-list">
+      <li>Is it difficult for you to use a computer?</li>
+      <li>Who taught you how to use a computer?</li>
+      <li>When was the first time you used a computer?</li>
+      <li>How often do you use a computer?</li>
+      <li>What do you usually use your computer for?</li>
+      <li>What kinds of computers are popular in your country?</li>
+    </ol>
+  </section>
+
+  <!-- ================= TOPIC 9 ================= -->
+  <section class="topic" id="t9">
+    <h2><span class="num">9</span> Shoes</h2>
+    <ol class="q-list">
+      <li>How often do you buy shoes?</li>
+      <li>How much money do you usually spend on shoes?</li>
+      <li>Have you ever bought shoes online?</li>
+      <li>Do you like to wear shoes that are comfortable or good-looking?</li>
+      <li>Do people like to wear shoes that are comfortable or good-looking?</li>
+      <li>What is your favourite type of shoes?</li>
+      <li>Why do some people have too many shoes?</li>
+    </ol>
+  </section>
+
+  <!-- ================= TOPIC 10 ================= -->
+  <section class="topic" id="t10">
+    <h2><span class="num">10</span> Recycling and rubbish</h2>
+    <ol class="q-list">
+      <li>Can you name products or materials that are commonly recycled?</li>
+      <li>Do you always try to recycle things like paper and plastic?</li>
+      <li>How do you feel when you see rubbish in the streets?</li>
+      <li>Why have people’s attitudes towards recycling changed over the last several years?</li>
+      <li>Do you think recycling is important?</li>
+    </ol>
+  </section>
+
+  <!-- ================= TOPIC 11 ================= -->
+  <section class="topic" id="t11">
+    <h2><span class="num">11</span> Politeness</h2>
+    <ol class="q-list">
+      <li>Who taught you to be polite?</li>
+      <li>How do people in your country show politeness?</li>
+      <li>What rules of politeness have changed in your country since 10 or 20 years ago?</li>
+    </ol>
+  </section>
+
+  <!-- ================= TOPIC 12 ================= -->
+  <section class="topic" id="t12">
+    <h2><span class="num">12</span> Names</h2>
+    <ol class="q-list">
+      <li>Is it difficult for you to remember people’s names?</li>
+      <li>How do you remember people’s names?</li>
+      <li>How do you feel when people can’t remember your name?</li>
+      <li>Do you often forget people’s names?</li>
+    </ol>
+  </section>
+
+  <!-- ================= TOPIC 13 ================= -->
+  <section class="topic" id="t13">
+    <h2><span class="num">13</span> Being bored</h2>
+    <ol class="q-list">
+      <li>Do you ever (often) get bored?</li>
+      <li>When would you feel bored?</li>
+      <li>Do you think school is boring?</li>
+      <li>What things are boring to you?</li>
+      <li>What do you do when you feel bored?</li>
+      <li>Do you feel more bored than when you were young?</li>
+    </ol>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <div class="cta">
+    <h3>Это материалы нашего приватного канала</h3>
+    <p>Больше вопросов и разборов IELTS Speaking Part 1 — в закрытом канале.</p>
+    <a class="tg-link" href="https://t.me/ielts_in1month" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M21.94 4.9 18.6 20.6c-.25 1.1-.9 1.37-1.82.85l-5.03-3.71-2.43 2.34c-.27.27-.5.5-1.01.5l.36-5.13L17.6 7.1c.4-.36-.09-.56-.63-.2L4.1 14.9l-4.98-1.56C-1.4 13.06-1.42 12.3.6 11.63L20.4 3.99c1.1-.4 2.06.26 1.54 1.9z"/>
+      </svg>
+      Перейти в @ielts_in1month
+    </a>
+  </div>
+
+  <p class="watermark">Private channel materials · <b>@ielts_in1month</b></p>
+
+</div>
+
+<!-- ================= FLOATING TG BUTTON ================= -->
+<a class="float-tg" href="https://t.me/ielts_in1month" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M21.94 4.9 18.6 20.6c-.25 1.1-.9 1.37-1.82.85l-5.03-3.71-2.43 2.34c-.27.27-.5.5-1.01.5l.36-5.13L17.6 7.1c.4-.36-.09-.56-.63-.2L4.1 14.9l-4.98-1.56C-1.4 13.06-1.42 12.3.6 11.63L20.4 3.99c1.1-.4 2.06.26 1.54 1.9z"/>
+  </svg>
+  @ielts_in1month
+</a>
+
+</body>
+</html>
